@@ -30,6 +30,7 @@ Commits limpios: Escribe mensajes claros en Git cuando guardes tus cambios (ej. 
 Revisión en equipo: Todo código nuevo entra como un Pull Request. Lo revisaremos juntos antes de fusionarlo (Merge).
 
 🔗 Enlaces Rápidos
+
 [Tablero de Tareas (Projects)](https://github.com/users/paoGonzalezUDG/projects/2)
 
 [Diseño Oficial en Figma](https://www.figma.com/design/XFH6tDZuUgGXEm9R8oHivc/%F0%9F%94%AE-IRIDIZEN-2026---Taller-web?node-id=1852-114&t=T3j1zMwMsnPXtnCe-1)
