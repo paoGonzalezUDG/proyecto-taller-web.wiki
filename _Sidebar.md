@@ -13,8 +13,12 @@ Requisitos de instalación:
 
 [Node & Composer](https://github.com/paoGonzalezUDG/proyecto-taller-web/wiki/Gu%C3%ADa:-Instalando-Node.js-y-Composer-(Los-Motores-de-tu-C%C3%B3digo))
 
-Recursos de diseño:
+🔗 Enlaces Rápidos
 
-[Proyecto](https://www.figma.com/design/XFH6tDZuUgGXEm9R8oHivc/%F0%9F%94%AE-IRIDIZEN-2026---Taller-web?node-id=1852-114&t=FUGHwwK8wXnSxSEo-1)
+[Tablero de Tareas (Projects)](https://github.com/users/paoGonzalezUDG/projects/2)
+
+[Diseño Oficial en Figma](https://www.figma.com/design/XFH6tDZuUgGXEm9R8oHivc/%F0%9F%94%AE-IRIDIZEN-2026---Taller-web?node-id=1852-114&t=T3j1zMwMsnPXtnCe-1)
+
+[Guía de Instalación de Herramientas](https://github.com/paoGonzalezUDG/proyecto-taller-web/wiki/Guia%E2%80%90de%E2%80%90Instalacion)
 
 
