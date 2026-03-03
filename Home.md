@@ -22,10 +22,10 @@ Commits limpios: Escribe mensajes claros en Git cuando guardes tus cambios (ej. 
 Revisión en equipo: Todo código nuevo entra como un Pull Request. Lo revisaremos juntos antes de fusionarlo (Merge).
 
 🔗 Enlaces Rápidos
-[Tablero de Tareas (Projects)](https://www.google.com/search?q=%23&authuser=1) (Agrega tu link aquí)
+[Tablero de Tareas (Projects)](https://www.google.com/search?q=%23&authuser=1)
 
-[Diseño Oficial en Figma](https://www.figma.com/design/XFH6tDZuUgGXEm9R8oHivc/%F0%9F%94%AE-IRIDIZEN-2026---Taller-web?node-id=1852-114&t=T3j1zMwMsnPXtnCe-1) (Agrega tu link aquí)
+[Diseño Oficial en Figma](https://www.figma.com/design/XFH6tDZuUgGXEm9R8oHivc/%F0%9F%94%AE-IRIDIZEN-2026---Taller-web?node-id=1852-114&t=T3j1zMwMsnPXtnCe-1)
 
-[Guía de Instalación de Herramientas](https://www.google.com/search?q=%23&authuser=1) (Crea otra página wiki para esto)
+[Guía de Instalación de Herramientas](https://github.com/paoGonzalezUDG/proyecto-taller-web/wiki/Guia%E2%80%90de%E2%80%90Instalacion)
 
 ¡Prepárense para codear! 💻
