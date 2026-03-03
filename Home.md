@@ -1,4 +1,5 @@
 🚀 Bienvenidos al Taller de Desarrollo Web
+
 ¡Hola a todos! En este espacio vamos a construir un proyecto web real desde cero. Olvídense de la teoría aburrida; aquí vamos a trabajar como lo hace una agencia de software profesional.
 
 🎯 Nuestro Objetivo
