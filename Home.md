@@ -4,9 +4,14 @@
 🎯 Nuestro Objetivo
 Diseñar, estructurar y programar un proyecto funcional utilizando el ecosistema de herramientas más demandado en la industria:
 
-Figma: Para el diseño visual y maquetación.
+[Git & GitHub](https://github.com/paoGonzalezUDG/proyecto-taller-web/wiki/Gu%C3%ADa:-Instalando-Git-y-Creando-tu-Cuenta-en-GitHub): Para el control de versiones y trabajo colaborativo.
 
-Git & GitHub: Para el control de versiones y trabajo colaborativo.
+[Laragon](https://github.com/paoGonzalezUDG/proyecto-taller-web/wiki/Gu%C3%ADa-de-Instalaci%C3%B3n:-Laragon-(Windows)): Servidor local.
+
+[Visual Studio Code](https://github.com/paoGonzalezUDG/proyecto-taller-web/wiki/Gu%C3%ADa:-Instalando-y-Configurando-Visual-Studio-Code): Editor profesional.
+
+[Figma](url): Para el diseño visual y maquetación.
+
 
 Node & Composer: Para la gestión de dependencias y el entorno de trabajo.
 
