@@ -24,7 +24,7 @@ Revisión en equipo: Todo código nuevo entra como un Pull Request. Lo revisarem
 🔗 Enlaces Rápidos
 [Tablero de Tareas (Projects)](https://www.google.com/search?q=%23&authuser=1) (Agrega tu link aquí)
 
-[Diseño Oficial en Figma](https://www.google.com/search?q=%23&authuser=1) ([Agrega tu link aquí](https://www.figma.com/design/XFH6tDZuUgGXEm9R8oHivc/%F0%9F%94%AE-IRIDIZEN-2026---Taller-web?node-id=1852-114&t=T3j1zMwMsnPXtnCe-1))
+[Diseño Oficial en Figma](https://www.figma.com/design/XFH6tDZuUgGXEm9R8oHivc/%F0%9F%94%AE-IRIDIZEN-2026---Taller-web?node-id=1852-114&t=T3j1zMwMsnPXtnCe-1) (Agrega tu link aquí)
 
 [Guía de Instalación de Herramientas](https://www.google.com/search?q=%23&authuser=1) (Crea otra página wiki para esto)
 
