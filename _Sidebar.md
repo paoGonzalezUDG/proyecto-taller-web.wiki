@@ -1,4 +1,4 @@
-Requisitos de instalación:
+Guía de instalaciones:
 
 [Git y GitHub](https://github.com/paoGonzalezUDG/proyecto-taller-web/wiki/Gu%C3%ADa:-Instalando-Git-y-Creando-tu-Cuenta-en-GitHub)
 [Comandos básicos](https://github.com/paoGonzalezUDG/proyecto-taller-web/wiki/Cheat-Sheet:-Sobreviviendo-a-Git-(Comandos-B%C3%A1sicos))
