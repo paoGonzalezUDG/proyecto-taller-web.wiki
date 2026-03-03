@@ -1,4 +1,4 @@
-Requisitos de instalación:`<br>`
+Requisitos de instalación:
 [Git y GitHub](https://github.com/paoGonzalezUDG/proyecto-taller-web/wiki/Gu%C3%ADa:-Instalando-Git-y-Creando-tu-Cuenta-en-GitHub)
 [Laragon (servidor local)](https://github.com/paoGonzalezUDG/proyecto-taller-web/wiki/Gu%C3%ADa-de-Instalaci%C3%B3n:-Laragon-(Windows))
 [Visual Studio Code](url)
