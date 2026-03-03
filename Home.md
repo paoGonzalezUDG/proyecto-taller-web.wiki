@@ -6,7 +6,7 @@ Diseñar, estructurar y programar un proyecto funcional utilizando el ecosistema
 
 [Git & GitHub](https://github.com/paoGonzalezUDG/proyecto-taller-web/wiki/Gu%C3%ADa:-Instalando-Git-y-Creando-tu-Cuenta-en-GitHub): Para el control de versiones y trabajo colaborativo.
 
-[Comandos básicos](https://github.com/paoGonzalezUDG/proyecto-taller-web/wiki/Cheat-Sheet:-Sobreviviendo-a-Git-(Comandos-B%C3%A1sicos))
+[Comandos básicos](https://github.com/paoGonzalezUDG/proyecto-taller-web/wiki/Cheat-Sheet:-Sobreviviendo-a-Git-(Comandos-B%C3%A1sicos)).
 
 [Laragon](https://github.com/paoGonzalezUDG/proyecto-taller-web/wiki/Gu%C3%ADa-de-Instalaci%C3%B3n:-Laragon-(Windows)): Servidor local.
 
