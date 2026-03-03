@@ -10,7 +10,7 @@ Diseñar, estructurar y programar un proyecto funcional utilizando el ecosistema
 
 [Visual Studio Code](https://github.com/paoGonzalezUDG/proyecto-taller-web/wiki/Gu%C3%ADa:-Instalando-y-Configurando-Visual-Studio-Code): Editor profesional.
 
-[Figma](url): Para el diseño visual y maquetación.
+[Figma Education](https://github.com/paoGonzalezUDG/proyecto-taller-web/wiki/Gu%C3%ADa:-Potenciando-tu-Navegador-con-Extensiones-de-Chrome): Para el diseño visual y maquetación.
 
 
 Node & Composer: Para la gestión de dependencias y el entorno de trabajo.
