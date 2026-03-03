@@ -14,6 +14,7 @@ Requisitos de instalación:
 [Node & Composer](https://github.com/paoGonzalezUDG/proyecto-taller-web/wiki/Gu%C3%ADa:-Instalando-Node.js-y-Composer-(Los-Motores-de-tu-C%C3%B3digo))
 
 Recursos de diseño:
+
 [Proyecto](https://www.figma.com/design/XFH6tDZuUgGXEm9R8oHivc/%F0%9F%94%AE-IRIDIZEN-2026---Taller-web?node-id=1852-114&t=FUGHwwK8wXnSxSEo-1)
 
 
