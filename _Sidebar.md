@@ -17,7 +17,7 @@ Guía de instalaciones:
 
 [Tablero de Tareas (Projects)](https://github.com/users/paoGonzalezUDG/projects/2)
 
-[Diseño Oficial en Figma](https://www.figma.com/design/XFH6tDZuUgGXEm9R8oHivc/%F0%9F%94%AE-IRIDIZEN-2026---Taller-web?node-id=1852-114&t=T3j1zMwMsnPXtnCe-1)
+[Diseño Oficial en Figma](https://www.figma.com/design/swFlPfTlGWFn7P4wH3iX35/Proyecto-para-taller-web---Maichef?node-id=1102-169&t=8O7WhzPNZvOBlhRD-1)
 
 [Guía de Instalación de Herramientas](https://github.com/paoGonzalezUDG/proyecto-taller-web/wiki/Guia%E2%80%90de%E2%80%90Instalacion)
 
