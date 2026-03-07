@@ -14,9 +14,6 @@ Ve a [figma.com](https://www.figma.com/) y haz clic en "Get started".
 Una vez que tengas tu cuenta y estés dentro, vamos a pedir el "upgrade".
 
 
-VIDEOS
-
-[Cómo duplicar proyecto en Figma](https://github.com/user-attachments/assets/b30cc966-846a-44c5-a032-5d975f26035a)
 
 Ve a la página especial para estudiantes: [figma.com/education](https://www.figma.com/education/)
 
@@ -46,3 +43,6 @@ Revisión manual: Te pedirán subir una foto de un documento que compruebe que e
 
 5. ¡Acepta la invitación al Equipo!
 Una vez que estés verificado, no necesitas crear nada más. Yo les enviaré un enlace especial a nuestro grupo de comunicación. Al darle clic, entrarán automáticamente a nuestro "Equipo de Trabajo" en Figma, donde todos tendremos los superpoderes de la cuenta Profesional listos para maquetar nuestro proyecto juntos. 🚀
+
+
+[Cómo duplicar proyecto en Figma](https://github.com/user-attachments/assets/b30cc966-846a-44c5-a032-5d975f26035a)
