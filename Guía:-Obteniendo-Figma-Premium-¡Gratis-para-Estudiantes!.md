@@ -3,7 +3,7 @@
 
 Esto nos dará acceso a proyectos ilimitados colaborativos y, lo más importante para nuestro taller: el Dev Mode, un panel especial que nos ayudará a extraer el código CSS y las medidas exactas de nuestros diseños en segundos.
 
-1. Crear tu cuenta base
+1. Crear tu cuenta base (cuenta institucional)
 Si ya creaste una cuenta en los pasos anteriores, puedes usar esa.
 
 Ve a [figma.com](https://www.figma.com/) y haz clic en "Get started".
