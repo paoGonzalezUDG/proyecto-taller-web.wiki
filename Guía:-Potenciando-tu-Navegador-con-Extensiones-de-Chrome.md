@@ -46,3 +46,5 @@ Ahí verás un "interruptor" azul en cada una. Apágalas cuando estés haciendo 
 
 ✅ Verificación Rápida
 Abre la página de tu universidad o tu sitio favorito, activa Wappalyzer y mira qué tecnologías usan. ¡Te sorprenderá lo mucho que vas a empezar a entender de cómo está construida la web!
+
+[Donde puedo ver mis extensiones de Chrome](https://github.com/user-attachments/assets/be36187c-faab-414f-bf29-5a12968fff8e)
