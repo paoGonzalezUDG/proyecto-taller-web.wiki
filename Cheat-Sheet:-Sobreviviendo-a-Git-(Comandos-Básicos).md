@@ -63,4 +63,5 @@ Escribe git status para ver dónde estás parado.
 Si el error menciona algo de "Merge Conflict", avísale a tu equipo o al instructor. Significa que dos personas editaron la misma línea de código al mismo tiempo y hay que elegir qué versión se queda.
 
 [Comandos](https://github.com/user-attachments/assets/b6d62ff4-c085-4419-8477-d283ef17c41f)
+
 [Verificar si mi consola en Git funciona](https://github.com/user-attachments/assets/750153c1-045c-4e5b-bc31-9185c06752fa)
