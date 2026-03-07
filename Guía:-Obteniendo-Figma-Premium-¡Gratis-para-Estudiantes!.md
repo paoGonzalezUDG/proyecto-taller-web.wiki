@@ -13,6 +13,11 @@ Ve a [figma.com](https://www.figma.com/) y haz clic en "Get started".
 2. Solicitar el Plan Educativo
 Una vez que tengas tu cuenta y estés dentro, vamos a pedir el "upgrade".
 
+
+VIDEOS
+
+[Cómo duplicar proyecto en Figma](https://github.com/user-attachments/assets/b30cc966-846a-44c5-a032-5d975f26035a)
+
 Ve a la página especial para estudiantes: [figma.com/education](https://www.figma.com/education/)
 
 Haz clic en el botón negro que dice "Get verified" (Verificarse).
