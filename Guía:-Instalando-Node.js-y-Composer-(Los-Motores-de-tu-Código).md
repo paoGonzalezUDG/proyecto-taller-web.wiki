@@ -53,4 +53,5 @@ Si composer -v te dibuja la palabra "Composer" con letras gigantes hechas de sí
 ¡Felicidades! Tienes una computadora configurada al nivel de cualquier desarrollador web profesional. Nos vemos en la primera clase. 🚀
 
 [No me reconoce la variable de entorno npm](https://www.youtube.com/shorts/mKwI95AtunA)
+
 [No me reconoce la variable de entorno npm](https://www.youtube.com/watch?v=t9_ziPwYUWI)
