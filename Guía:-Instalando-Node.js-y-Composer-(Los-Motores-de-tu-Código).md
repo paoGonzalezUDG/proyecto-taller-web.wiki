@@ -54,4 +54,4 @@ Si composer -v te dibuja la palabra "Composer" con letras gigantes hechas de sí
 
 [NodeJS término npm no sé reconoce como nombre de un cmdlet](https://www.youtube.com/shorts/mKwI95AtunA)
 
-[No me reconoce la variable de entorno npm](https://www.youtube.com/watch?v=t9_ziPwYUWI)
+[No se puede ejecutar el código "npm-install" en Visual Studio Code](https://www.youtube.com/watch?v=t9_ziPwYUWI)
