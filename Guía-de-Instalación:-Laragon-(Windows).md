@@ -17,7 +17,7 @@ Ruta de instalación: Deja la que viene por defecto, que es C:\laragon. (Es muy 
 
 ✅ Run Laragon when Windows starts (Opcional, pero cómodo).
 
-✅ Auto virtual hosts (¡Obligatorio! Esto hará que tus proyectos tengan enlaces bonitos como http://mi-taller.test).
+✅ Auto virtual hosts (¡Obligatorio! Esto hará que tus proyectos tengan enlaces bonitos).
 
 Haz clic en "Install" y espera a que termine.
 
