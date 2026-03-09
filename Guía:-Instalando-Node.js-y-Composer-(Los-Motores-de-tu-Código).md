@@ -51,3 +51,6 @@ Si node -v y npm -v te devuelven un número (ej. v20.x.x), ¡Node está listo!
 Si composer -v te dibuja la palabra "Composer" con letras gigantes hechas de símbolos ASCII, ¡tu entorno PHP está perfecto!
 
 ¡Felicidades! Tienes una computadora configurada al nivel de cualquier desarrollador web profesional. Nos vemos en la primera clase. 🚀
+
+[No me reconoce la variable de entorno npm](https://www.youtube.com/shorts/mKwI95AtunA)
+[No me reconoce la variable de entorno npm](https://www.youtube.com/watch?v=t9_ziPwYUWI)
