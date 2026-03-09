@@ -35,7 +35,7 @@ En la ventana de Laragon, haz clic en el botón "Root". Esto abrirá la carpeta 
 
 Todo lo que pongas en esta carpeta será tu página web. Crea una nueva carpeta ahí dentro llamada taller.
 
-Ahora abre tu navegador (Chrome, Edge, etc.) y escribe esta dirección: http://mi-portfolio.test
+Ahora abre tu navegador (Chrome, Edge, etc.) y escribe esta dirección: http://proyecto-taller-web.test
 
 Si ves una página en blanco (o un índice), ¡felicidades! Tu servidor local está funcionando perfectamente.
 
