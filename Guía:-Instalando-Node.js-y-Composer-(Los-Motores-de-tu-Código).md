@@ -52,6 +52,10 @@ Si composer -v te dibuja la palabra "Composer" con letras gigantes hechas de sí
 
 ¡Felicidades! Tienes una computadora configurada al nivel de cualquier desarrollador web profesional. Nos vemos en la primera clase. 🚀
 
+Errores
+
+![7zip o Winrar no estan instalados](https://github.com/user-attachments/assets/6ed09fb7-af95-4df6-9203-02cc7fb2b765)
+
 [NodeJS término npm no sé reconoce como nombre de un cmdlet](https://www.youtube.com/shorts/mKwI95AtunA)
 
 [No se puede ejecutar el código "npm-install" en Visual Studio Code](https://www.youtube.com/watch?v=t9_ziPwYUWI)
