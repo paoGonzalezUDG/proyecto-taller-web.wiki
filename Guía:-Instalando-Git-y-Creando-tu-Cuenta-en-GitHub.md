@@ -1,49 +1,52 @@
-🐙 Guía: Instalando Git y Creando tu Cuenta en GitHub
-¡Hola! En el mundo real, los desarrolladores no se pasan el código por USB, ni por WhatsApp, ni por Google Drive. Usamos un sistema llamado Git para guardar el historial exacto de nuestros cambios y GitHub para subirlo a la nube y trabajar en equipo sin sobreescribir el trabajo de los demás.
+## 1. Crear cuenta en GitHub
+Esta cuenta servirá como repositorio remoto para el taller y como portafolio profesional.
 
-Piensa en Git como la "máquina del tiempo" de tu código, y en GitHub como la "red social" donde lo compartes con tu equipo.
+* Ve a [github.com](https://github.com/) y haz clic en "Sign up" (Registrarse).
 
-1. Crear tu cuenta en GitHub (La Nube)
-Vamos a crear tu perfil profesional. Esto te servirá no solo para este taller, sino como tu portafolio oficial para futuros trabajos.
+* Proporciona tu correo electrónico personal. Después te sugiero agregar como correo adicional tu correo institucional para tener la posibilidad de acceder al **GitHub Student Developer Pack**, el cual otorga licencias de herramientas profesionales.
 
-Ve a [github.com](https://github.com/) y haz clic en "Sign up" (Registrarse).
+* Define una contraseña y un nombre de usuario profesional (utiliza variaciones de tu nombre y apellido; evita apodos).
 
-Sigue la animación espacial e ingresa tu correo. Tip universitario: Si tienes un correo institucional de tu universidad (ej. @alumnos.tu-universidad.edu.mx), ¡úsalo! GitHub tiene un programa llamado Student Developer Pack que te regalará licencias profesionales y herramientas muy útiles más adelante.
+* Completa la verificación de seguridad y confirma tu cuenta con el código enviado a tu correo.
 
-Elige una contraseña segura y un nombre de usuario profesional (evita apodos informales; usa variaciones de tu nombre/apellido, por ejemplo: juanperez-dev o jperez-web).
+## 2. Instalar Git localmente
+**Nota:** _Si eres usuario de Windows y ya instalaste Laragon Full, Git se encuentra incluido en el paquete. Puedes omitir esta sección y continuar en el paso 3._
 
-Resuelve el captcha y verifica tu cuenta con el código que te llegará por correo. ¡Listo!
+### Para usuarios de Windows (sin Laragon):
 
-2. Instalar Git (El Motor en tu Computadora)
-Nota rápida: Si eres usuario de Windows y ya instalaste Laragon Full siguiendo nuestra guía anterior, ¡sorpresa! Ya tienes Git instalado en tu computadora. Puedes saltar directamente al Paso 3.
+* Ve a [git-scm.com/download/win](https://git-scm.com/download/win) y descarga el instalador "64-bit Git for Windows Setup".
 
-Para usuarios de Windows (Si no usas Laragon):
+* Ejecuta el archivo. Mantén la configuración predeterminada y selecciona "Next" en todas las ventanas hasta finalizar el proceso.
 
-Ve a [git-scm.com/download/win](https://git-scm.com/download/win) y descarga el instalador "64-bit Git for Windows Setup".
+### Para usuarios de macOS:
 
-Ejecuta el archivo. Vas a ver MUCHAS pantallas de configuración con opciones extrañas. La regla de oro aquí es: No cambies nada. Solo haz clic en "Next" (Siguiente) en todas las pantallas hasta que termine de instalar.
+* Abre la aplicación Terminal.
 
-Para usuarios de Mac:
+* Ejecuta el comando
 
-Abre tu aplicación Terminal (búscala en la lupa de Spotlight).
+  `git --version.`
 
-Escribe el comando git --version y presiona la tecla Enter.
+Si no cuentas con el software, el sistema desplegará un cuadro de diálogo sugiriendo la instalación de las "Command Line Tools". Acepta y sigue las instrucciones en pantalla.
 
-Si no lo tienes instalado, tu Mac te abrirá una ventanita ofreciéndote instalar las "Command Line Tools". Acéptalo y sigue los pasos en pantalla.
+## 3. Configuración de credenciales
+Git necesita saber quién eres para ponerle tu firma (como autor) a cada línea de código que escribas. Si no haces esto, no podrás subir tu proyecto.
 
-3. El Paso Crítico: Presentarte ante Git
-Ahora que tienes tu cuenta en la nube y el programa en tu compu, necesitamos conectarlos. Git necesita saber quién eres para ponerle tu firma (como autor) a cada línea de código que escribas. Si no haces esto, no podrás subir tu proyecto.
-
-Abre tu terminal (en Windows busca "Git Bash" en tu menú de inicio; en Mac abre la Terminal normal). Escribe estos dos comandos, presionando Enter después de cada uno. Asegúrate de poner tus datos reales y dejar las comillas:
+Abre tu línea de comandos (Git Bash en Windows; Terminal en macOS) y ejecuta los siguientes comandos, reemplazando el texto entre comillas con tu información:
 
 Bash
-git config --global user.name "Tu Nombre y Apellido"
-git config --global user.email "elcorreo@queusasteengithub.com"
-(Ojo: Es vital usar exactamente el mismo correo con el que te registraste en GitHub en el paso 1).
 
-4. Comprobación Final ✅
-En esa misma ventana negra de tu terminal, escribe el siguiente comando:
+`git config --global user.name "Tu Nombre y Apellido"`
 
-Bash
-git config --list
-Si entre todo el texto que aparece logras ver tu nombre y tu correo... ¡Felicidades! Ya estás listo para clonar repositorios, hacer commits y mandar tu código a la nube sin perder el trabajo de tus compañeros. 🚀
+`git config --global user.email "elcorreo@queusasteengithub.com"`
+
+(**Ojo:** Es vital usar exactamente el mismo correo con el que te registraste en GitHub en el paso 1).
+
+El correo configurado aquí debe coincidir exactamente con el utilizado en el registro de la cuenta de GitHub.
+
+## 4. Verificación final
+
+En la misma línea de comandos, ejecuta:
+
+`git config --list`
+
+Revisa la salida de texto. Si tu nombre y correo electrónico aparecen en la lista, la configuración de Git y GitHub concluyó correctamente. Tu entorno está preparado para operar con repositorios.
