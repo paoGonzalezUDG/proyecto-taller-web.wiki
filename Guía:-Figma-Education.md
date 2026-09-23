@@ -40,7 +40,7 @@ El sistema procesará la solicitud bajo uno de estos dos flujos:
 
 ## 5. Acceso al entorno colaborativo
 
-* [Clic para ver proyecto en FIgma](https://github.com/user-attachments/assets/b30cc966-846a-44c5-a032-5d975f26035a)
+* [Clic para ver proyecto en FIgma](https://www.figma.com/files/folder/659089827)
 
 * Duplicar proyecto
 
