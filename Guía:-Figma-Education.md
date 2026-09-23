@@ -44,4 +44,4 @@ El sistema procesará la solicitud bajo uno de estos dos flujos:
 
 * Duplicar proyecto
 
-<img width="1100" height="400" alt="image" src="https://github.com/user-attachments/assets/45266420-0691-4582-a66e-06f71924e156" />
+<img width="1100" height="350" alt="image" src="https://github.com/user-attachments/assets/45266420-0691-4582-a66e-06f71924e156" />
