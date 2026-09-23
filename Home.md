@@ -5,11 +5,13 @@
 🎯 Nuestro Objetivo
 Diseñar, estructurar y programar un proyecto funcional utilizando el ecosistema de herramientas más demandado en la industria:
 
-[Git & GitHub](https://github.com/paoGonzalezUDG/proyecto-taller-web/wiki/Gu%C3%ADa:-Instalando-Git-y-Creando-tu-Cuenta-en-GitHub): Para el control de versiones y trabajo colaborativo.
+## Guías
+
+[Git & GitHub](https://github.com/paoGonzalezUDG/proyecto-taller-web/wiki/Guía:-Instalando-Git-y-Creando-tu-Cuenta-en-GitHub): Para el control de versiones y trabajo colaborativo.
+
+[Laragon](https://github.com/paoGonzalezUDG/proyecto-taller-web/wiki/Gu%C3%ADa:-Laragon): Servidor local.
 
 [Comandos básicos](https://github.com/paoGonzalezUDG/proyecto-taller-web/wiki/Cheat-Sheet:-Sobreviviendo-a-Git-(Comandos-B%C3%A1sicos)).
-
-[Laragon](https://github.com/paoGonzalezUDG/proyecto-taller-web/wiki/Gu%C3%ADa-de-Instalaci%C3%B3n:-Laragon-(Windows)): Servidor local.
 
 [Visual Studio Code](https://github.com/paoGonzalezUDG/proyecto-taller-web/wiki/Gu%C3%ADa:-Instalando-y-Configurando-Visual-Studio-Code): Editor profesional.
 
