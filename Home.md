@@ -15,7 +15,7 @@ Diseñar, estructurar y programar un proyecto funcional utilizando el ecosistema
 
 [Extensiones de Chrome](https://github.com/paoGonzalezUDG/proyecto-taller-web/wiki/Gu%C3%ADa:-Potenciando-tu-Navegador-con-Extensiones-de-Chrome): Herramientas para potencializar tus proyectos.
 
-[Figma Education](https://github.com/paoGonzalezUDG/proyecto-taller-web/wiki/Gu%C3%ADa:-Obteniendo-Figma-Premium-%C2%A1Gratis-para-Estudiantes!): Para el diseño visual y maquetación.
+[Figma Education](https://github.com/paoGonzalezUDG/proyecto-taller-web/wiki/Guía:-Figma-Education): Para el diseño visual y maquetación.
 
 [Node & Composer](https://github.com/paoGonzalezUDG/proyecto-taller-web/wiki/Gu%C3%ADa:-Instalando-Node.js-y-Composer-(Los-Motores-de-tu-C%C3%B3digo)): Para la gestión de dependencias y el entorno de trabajo.
 
