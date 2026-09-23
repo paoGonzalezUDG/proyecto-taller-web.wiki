@@ -1,50 +1,35 @@
-🧩 Guía: Potenciando tu Navegador con Extensiones de Chrome
-¡Hola! Como desarrolladores web, nuestro navegador (Google Chrome, Brave o Edge) es nuestra zona de pruebas. Para facilitarnos la vida al momento de maquetar nuestros diseños y revisar que nuestro código funcione bien, vamos a instalar unas cuantas herramientas gratuitas directamente en el navegador.
+El navegador web funciona como el entorno principal de pruebas y depuración. Para agilizar el flujo de trabajo entre el diseño y la maquetación, es necesario instalar herramientas específicas en Google Chrome (o navegadores basados en Chromium como Edge o Brave).
 
-Piensa en estas extensiones como la "navaja suiza" que todo programador front-end y back-end debe tener a la mano.
+## 1. Proceso de instalación
 
-1. ¿Cómo instalar una extensión?
-El proceso es idéntico para cualquier herramienta que queramos agregar:
+* Accede a [Chrome Web Store](https://chrome.google.com/webstore?authuser=0).
 
-Abre Google Chrome y ve a la [Chrome Web Store](https://chrome.google.com/webstore?authuser=1).
+Utiliza el buscador para localizar la extensión requerida.
 
-En el buscador de la izquierda, escribe el nombre de la extensión.
+* Haz clic en el botón "Añadir a Chrome" y concede los permisos de ejecución.
 
-Haz clic en el botón azul que dice "Añadir a Chrome" y acepta los permisos.
+Para mantener el acceso rápido, abre el menú de extensiones (icono de rompecabezas en la esquina superior derecha) y selecciona el icono de fijar (tachuela) junto a cada herramienta instalada.
 
-¡Tip de Pro! Para no perderlas de vista, haz clic en el ícono de la pieza de rompecabezas 🧩 en la esquina superior derecha de tu navegador y presiona el ícono de la "tachuela" (fijar) al lado de cada extensión nueva.
+## 2. Herramientas requeridas para el taller
 
-2. El "Kit de Supervivencia" del Desarrollador (Instala estas 5)
-Busca e instala las siguientes extensiones. Las usaremos muchísimo cuando pasemos nuestro diseño de Figma a código HTML/CSS:
+Instala estrictamente las siguientes extensiones. Serán utilizadas para el análisis del sitio de referencia, la maquetación CSS y la auditoría final:
 
-🎨 [ColorZilla](https://chromewebstore.google.com/detail/colorzilla/bhlhnicpbhignbdhedgjhgdocnmhomnp?hl=en-US&utm_source=ext_sidebar): Te da un "gotero" con el que puedes hacer clic en cualquier parte de cualquier página web y copiar exactamente el código de color (hexadecimal o RGB) para usarlo en tu CSS.
+> [Wappalyzer](https://chromewebstore.google.com/detail/wappalyzer-technology-pro/gppongmhjkpfnbhagpmjfkannfbllamg?hl=en-US&utm_source=ext_sidebar): Identifica las tecnologías subyacentes de cualquier sitio web (CMS, lenguajes de servidor, bases de datos y librerías de JavaScript). Útil para analizar el sitio del cliente real en la Sesión 3.
 
-📏 [Page Ruler Redux (o similares)](https://chromewebstore.google.com/detail/page-ruler/jcbmcnpepaddcedmjdcmhbekjhbfnlff?hl=en-US&utm_source=ext_sidebar): Literalmente pone una regla en tu pantalla para que midas cuántos píxeles de ancho o alto tiene un botón, una imagen o un margen. ¡Perfecto para que tu web quede idéntica al diseño original!
+> [CSS Peeper](https://chromewebstore.google.com/detail/css-peeper/mbnbehikldjhnfehhnaidhjhoofhpehk?hl=en-US&utm_source=ext_sidebar): Extrae rápidamente la paleta de colores, tipografías y recursos gráficos de una página web en vivo, facilitando la validación contra los tokens de diseño de Figma.
 
-폰 [WhatFont](https://chromewebstore.google.com/detail/whatfont/jgeefkaionmdkgligjchjeeakclckgmc?hl=en-US&utm_source=ext_sidebar): ¿Viste una tipografía increíble en otra página y quieres usarla en tu proyecto? Solo activas esta extensión, pasas el ratón por encima del texto y te dirá exactamente qué fuente es, su tamaño y su peso.
+> [Pesticide](https://chromewebstore.google.com/detail/pesticide-advanced-css-de/jeebpgmphhagpecfiophljpkhncoajcg?hl=en-US&utm_source=ext_sidebar): Delinea visualmente todos los contenedores y elementos del DOM en la pantalla. Es una herramienta crítica para diagnosticar problemas de alineación, márgenes y el modelo de caja (Box Model) durante la escritura de CSS.
 
-🕵️ [Wappalyzer](https://chromewebstore.google.com/detail/wappalyzer-technology-pro/gppongmhjkpfnbhagpmjfkannfbllamg?hl=en-US&utm_source=ext_sidebar): ¡Esta es magia pura! Te dice con qué tecnologías está construida cualquier página que visites. Te mostrará si usan PHP, bases de datos SQL, Node.js, librerías de JavaScript o gestores de contenido.
+> [Meta Explorer - SEO Meta and On-Page SEO tools](https://chromewebstore.google.com/detail/meta-explorer-seo-meta-an/dggmapjanngfjjakfgeoegfmgpmcamfh?hl=en-US&utm_source=ext_sidebar): Extrae y audita la estructura de etiquetas HTML (Title, descripciones, jerarquía de encabezados H1-H6) para verificar el cumplimiento de estándares técnicos de SEO On-Page.
 
-🚀 [SEO META in 1 CLICK](https://chromewebstore.google.com/detail/seo-meta-in-1-click/bjogjfinolnhfhkbipphpdlldadpnmhc?hl=en-US&utm_source=ext_sidebar): Como en este taller también veremos buenas prácticas (como el archivo robots.txt y URLs limpias), esta extensión nos ayudará a auditar nuestra página con un solo clic para ver si la estructura de nuestras etiquetas es amigable para los buscadores de Google.
+> [GoFullPage - Full Page Screen Capture](https://chromewebstore.google.com/detail/gofullpage-full-page-scre/fdpohaocaechififmbbbbbknoalclacl?hl=en-US&utm_source=ext_sidebar): Genera una captura de imagen de la página web completa, desde el header hasta el footer. Será necesaria para generar las evidencias visuales de los entregables y el Pull Request final.
 
-[Eyedropper - color picker tool](https://chromewebstore.google.com/detail/eyedropper-color-picker-t/naokfdgdgffhhcooogamafjfpmeknkla?hl=en-US&utm_source=ext_sidebar): Te permite capturar cualquier color en la pantalla.
+## 3. Gestión de memoria y rendimiento
 
-[Meta Explorer - SEO Meta and On-Page SEO tools](https://chromewebstore.google.com/detail/meta-explorer-seo-meta-an/dggmapjanngfjjakfgeoegfmgpmcamfh?hl=en-US&utm_source=ext_sidebar): Para encontrar Meta SEO de cualquier sitio web que navegues
+Las extensiones activas consumen memoria RAM y procesamiento en segundo plano. Si el navegador presenta problemas de rendimiento al ejecutar los servidores locales, desactiva las herramientas temporalmente:
 
-[Mobile simulator - responsive testing tool](https://chromewebstore.google.com/detail/mobile-simulator-responsi/ckejmhbmlajgoklhgbapkiccekfoccmk?hl=en-US&utm_source=ext_sidebar): Simulador de smartphone y tablet en ordenador con varios modelos para probar sitios web móviles adaptables.
+* Navega a Menú (tres puntos) > Extensiones > Gestionar extensiones.
 
-[Responsive Viewer](https://chromewebstore.google.com/detail/responsive-viewer/inmopeiepgfljkpkidclfgbgbmfcennb?hl=en-US&utm_source=ext_sidebar): Mostrar varias pantallas una vez, probador de diseño adaptable
+* Desactiva el interruptor principal de cada extensión que no esté en uso.
 
-[Window Resizer](https://chromewebstore.google.com/detail/window-resizer/kkelicaakdanhinjdeammmilcgefonfh?hl=en-US&utm_source=ext_sidebar): Cambiar el tamaño de la ventana del navegador para emular varias resoluciones de pantalla.
-
-3. ¿Y si mi computadora se pone lenta?
-Las extensiones son geniales, pero consumen memoria RAM. Si sientes que tu navegador está muy pesado, no necesitas desinstalar las extensiones.
-
-Simplemente ve al menú de Chrome (los 3 puntitos) > Extensiones > Gestionar extensiones.
-
-Ahí verás un "interruptor" azul en cada una. Apágalas cuando estés haciendo tarea o viendo Netflix, y préndelas solo cuando estemos en el taller programando.
-
-✅ Verificación Rápida
-Abre la página de tu universidad o tu sitio favorito, activa Wappalyzer y mira qué tecnologías usan. ¡Te sorprenderá lo mucho que vas a empezar a entender de cómo está construida la web!
-
-[Donde puedo ver mis extensiones de Chrome](https://github.com/user-attachments/assets/be36187c-faab-414f-bf29-5a12968fff8e)
+* Actívalas únicamente durante los bloques de desarrollo y depuración del taller.
