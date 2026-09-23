@@ -11,9 +11,7 @@ Diseñar, estructurar y programar un proyecto funcional utilizando el ecosistema
 
 [Laragon](https://github.com/paoGonzalezUDG/proyecto-taller-web/wiki/Gu%C3%ADa:-Laragon): Servidor local.
 
-[Comandos básicos](https://github.com/paoGonzalezUDG/proyecto-taller-web/wiki/Cheat-Sheet:-Sobreviviendo-a-Git-(Comandos-B%C3%A1sicos)).
-
-[Visual Studio Code](https://github.com/paoGonzalezUDG/proyecto-taller-web/wiki/Gu%C3%ADa:-Instalando-y-Configurando-Visual-Studio-Code): Editor profesional.
+[Visual Studio Code](https://github.com/paoGonzalezUDG/proyecto-taller-web/wiki/Guía:-Visual-Studio-Code): Editor profesional.
 
 [Extensiones de Chrome](https://github.com/paoGonzalezUDG/proyecto-taller-web/wiki/Gu%C3%ADa:-Potenciando-tu-Navegador-con-Extensiones-de-Chrome): Herramientas para potencializar tus proyectos.
 
