@@ -3,7 +3,7 @@ Guía de instalaciones:
 [Git y GitHub](https://github.com/paoGonzalezUDG/proyecto-taller-web/wiki/Gu%C3%ADa:-Instalando-Git-y-Creando-tu-Cuenta-en-GitHub)
 [Comandos básicos](https://github.com/paoGonzalezUDG/proyecto-taller-web/wiki/Cheat-Sheet:-Sobreviviendo-a-Git-(Comandos-B%C3%A1sicos))
 
-[Laragon](https://github.com/paoGonzalezUDG/proyecto-taller-web/wiki/Gu%C3%ADa-de-Instalaci%C3%B3n:-Laragon-(Windows))
+[Laragon](https://github.com/paoGonzalezUDG/proyecto-taller-web/wiki/Gu%C3%ADa:-Laragon)
 
 [Visual Studio Code](https://github.com/paoGonzalezUDG/proyecto-taller-web/wiki/Gu%C3%ADa%3A-Instalando-y-Configurando-Visual-Studio-Code/_edit)
 
