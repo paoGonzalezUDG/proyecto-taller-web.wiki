@@ -95,26 +95,20 @@ https://github.com/user-attachments/assets/f8684481-aa03-478c-9865-ba2d0c690de9
 
 Sin esto, los enlaces permanentes de WordPress dan **404 en todas las páginas menos la portada**.
 
-1. Menú → **Apache → httpd.conf → mod_rewrite  → LoadModule rewrite_module modules/mod_rewrite.so ** (debe quedar sin el #).
+1. Menú → **Apache → httpd.conf → mod_rewrite → LoadModule rewrite_module modules/mod_rewrite.so ** (debe quedar sin el #).
 2. **Reload**.
 
 <img width="670" height="445" alt="image" src="https://github.com/user-attachments/assets/2cc22397-add6-467c-a593-fe3c77de934d" />
 
 https://github.com/user-attachments/assets/363fddec-3dc3-4134-8871-093bc270631b
 
-## 7. Crear la carpeta del proyecto
+## 7. Instalar herramientas
 
-* Haz clic en el botón "Stop". Después, clic en "Root". Esto abrirá el directorio raíz del servidor (C:\laragon\www).
+Descargar el gestor de base de datos:
 
-* Crea una nueva carpeta llamada **recal**.
+* Menú → Tools → Quick add → phpmyadmin
 
-* Clic en el botón "Start All".
-
-* Abre un navegador web e ingresa la dirección [http://recal.test](http://recal.test).
-
-https://github.com/user-attachments/assets/99cce6ec-290e-4d69-a6ea-7552e25ea36a
-
-Si visualizas una página en blanco o un índice de directorio, la instalación y configuración del servidor local fueron exitosas.
+https://github.com/user-attachments/assets/627b4a77-6865-48fe-996e-e0d5c59b782b
 
 ---
 
